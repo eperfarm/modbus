@@ -1,0 +1,12 @@
+{
+  "name": "Hello World Python Addon",
+  "version": "1.0.0",
+  "slug": "hello_world",
+  "description": "Egyszerű Home Assistant addon, ami futtat egy Python szkriptet (wlsscript.py)",
+  "arch": ["amd64", "aarch64"],
+  "startup": "application",
+  "boot": "auto",
+  "options": {},
+  "schema": {},
+  "init": false
+}
